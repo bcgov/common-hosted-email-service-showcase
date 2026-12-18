@@ -1,5 +1,5 @@
 ARG APP_ROOT=/opt/app-root/src
-ARG BASE_IMAGE=docker.io/node:26.12.1-alpine
+ARG BASE_IMAGE=docker.io/node:26.15.1-alpine
 
 #
 # Build the app
